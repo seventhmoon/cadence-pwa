@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Real-time grammar, style, and tone proofing studio and installable PWA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
